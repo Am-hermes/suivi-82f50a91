@@ -67,7 +67,7 @@ footer { text-align:center; font-size:0.65rem; color:#999; margin-top:16px; padd
     <img src="logo.png" alt="AM" class="logo">
     <h1>📚 Suivi scolaire</h1>
   </div>
-  <div class="updated">Mise à jour : 27/11/2026 à 18h03</div>
+  <div class="updated">Mise à jour : 30/11/2026 à 18h04</div>
   <div class="childtabs">
     <button class="childtab-btn active" onclick="showChild('child-patxi', this)">Patxi</button>
     <button class="childtab-btn" onclick="showChild('child-juliette', this)">Juliette</button>
@@ -80,16 +80,11 @@ footer { text-align:center; font-size:0.65rem; color:#999; margin-top:16px; padd
 <div class="content">
 <div id="child-patxi" class="childview active">
 <div class="section-title">🗓️ Emploi du temps</div>
-<div class="eday"><div class="eday-title">vendredi 27/11 <span class="eday-range">08:55 - 16:45</span></div><div class="erow cancelled"><span class="etime">08:00-08:55</span><span class="emat">FRANCAIS (annulé)</span><span class="eprof">MANNINO C. · Salle 4B</span></div>
-<div class="erow"><span class="etime">08:55-09:50</span><span class="emat">ANGLAIS LV1</span><span class="eprof">LE MASLE C. · Salle 4B</span></div>
-<div class="erow"><span class="etime">10:10-11:05</span><span class="emat">TECHNOLOGIE</span><span class="eprof">ESPARIAT  C. · Salle 4B</span></div>
-<div class="erow"><span class="etime">11:05-12:00</span><span class="emat">ARTS PLASTIQUES</span><span class="eprof">CAMELIA G. · SALLE D'ARTS</span></div>
-<div class="erow"><span class="etime">12:00-12:55</span><span class="emat">VIE DE CLASSE</span><span class="eprof">LE MASLE C.</span></div>
-<div class="erow"><span class="etime">13:45-16:45</span><span class="emat">ED.PHYSIQUE &amp; SPORT.</span><span class="eprof">CESBRON M. · INST° EXTERIEURE</span></div>
-</div>
-<div class="eday"><div class="eday-title">lundi 30/11 <span class="eday-range">10:10 - 16:45</span></div><div class="erow"><span class="etime">10:10-11:05</span><span class="emat">MATHEMATIQUES</span><span class="eprof">BELLUMORE S. · Salle 4B</span></div>
+<div class="eday"><div class="eday-title">lundi 30/11 <span class="eday-range">10:10 - 16:45</span></div><div class="erow pause"><span class="etime">08:00-10:10</span><span class="emat">Pause</span></div>
+<div class="erow"><span class="etime">10:10-11:05</span><span class="emat">MATHEMATIQUES</span><span class="eprof">BELLUMORE S. · Salle 4B</span></div>
 <div class="erow"><span class="etime">11:05-12:00</span><span class="emat">FRANCAIS</span><span class="eprof">MANNINO C. · Salle 4B</span></div>
 <div class="erow"><span class="etime">12:00-12:55</span><span class="emat">LCA LATIN</span><span class="eprof">MANNINO C.</span></div>
+<div class="erow pause"><span class="etime">12:55-13:45</span><span class="emat">Pause</span></div>
 <div class="erow"><span class="etime">13:45-14:40</span><span class="emat">HISTOIRE &amp; GEOGRAPH.</span><span class="eprof">PLATANIA F. · Salle 4B</span></div>
 <div class="erow"><span class="etime">14:40-15:35</span><span class="emat">FRANCAIS</span><span class="eprof">MANNINO C. · Salle 4B</span></div>
 <div class="erow"><span class="etime">15:50-16:45</span><span class="emat">ANGLAIS LV1</span><span class="eprof">LE MASLE C. · Salle 4B</span></div>
@@ -98,6 +93,7 @@ footer { text-align:center; font-size:0.65rem; color:#999; margin-top:16px; padd
 <div class="erow"><span class="etime">10:10-11:05</span><span class="emat">#NAH</span><span class="eprof">LE ROND  S.</span></div>
 <div class="erow"><span class="etime">11:05-12:00</span><span class="emat">#NAH</span><span class="eprof">QUERO  M.</span></div>
 <div class="erow"><span class="etime">11:05-12:00</span><span class="emat">#NAH</span><span class="eprof">MARTILLI M.</span></div>
+<div class="erow pause"><span class="etime">12:00-13:45</span><span class="emat">Pause</span></div>
 <div class="erow"><span class="etime">13:45-14:40</span><span class="emat">ESPAGNOL LV2</span><span class="eprof">QUERO  M. · Salle 4A</span></div>
 <div class="erow"><span class="etime">14:40-15:35</span><span class="emat">SCIENCES VIE &amp; TERRE</span><span class="eprof">LE ROND  S. · Salle 4B</span></div>
 <div class="erow"><span class="etime">15:50-16:45</span><span class="emat">LCA LATIN</span><span class="eprof">MANNINO C.</span></div>
@@ -105,87 +101,89 @@ footer { text-align:center; font-size:0.65rem; color:#999; margin-top:16px; padd
 <div class="eday"><div class="eday-title">mercredi 02/12 <span class="eday-range">08:00 - 11:05</span></div><div class="erow"><span class="etime">08:00-08:55</span><span class="emat">PHYSIQUE-CHIMIE</span><span class="eprof">LAGIER M.</span></div>
 <div class="erow"><span class="etime">08:55-09:50</span><span class="emat">TECHNOLOGIE</span><span class="eprof">ESPARIAT  C.</span></div>
 <div class="erow"><span class="etime">10:10-11:05</span><span class="emat">FRANCAIS</span><span class="eprof">MANNINO C. · Salle 4B</span></div>
+<div class="erow pause"><span class="etime">11:05-17:00</span><span class="emat">Pause</span></div>
 </div>
-<div class="eday"><div class="eday-title">jeudi 03/12 <span class="eday-range">08:55 - 15:35</span></div><div class="erow"><span class="etime">08:55-09:50</span><span class="emat">PHYSIQUE-CHIMIE</span><span class="eprof">LAGIER M. · Salle 4B</span></div>
+<div class="eday"><div class="eday-title">jeudi 03/12 <span class="eday-range">08:55 - 15:35</span></div><div class="erow pause"><span class="etime">08:00-08:55</span><span class="emat">Pause</span></div>
+<div class="erow"><span class="etime">08:55-09:50</span><span class="emat">PHYSIQUE-CHIMIE</span><span class="eprof">LAGIER M. · Salle 4B</span></div>
 <div class="erow"><span class="etime">10:10-12:00</span><span class="emat">MATHEMATIQUES</span><span class="eprof">BELLUMORE S. · Salle 4B</span></div>
 <div class="erow"><span class="etime">12:00-12:55</span><span class="emat">ANGLAIS LV1</span><span class="eprof">LE MASLE C. · Salle 4B</span></div>
+<div class="erow pause"><span class="etime">12:55-13:45</span><span class="emat">Pause</span></div>
 <div class="erow"><span class="etime">13:45-14:40</span><span class="emat">EDUCATION MUSICALE</span><span class="eprof">FAURE C. · SALLE D'ARTS</span></div>
 <div class="erow"><span class="etime">14:40-15:35</span><span class="emat">ANGLAIS LV1</span><span class="eprof">LE MASLE C. · Salle 4B</span></div>
+<div class="erow pause"><span class="etime">15:35-17:00</span><span class="emat">Pause</span></div>
 </div>
 <div class="eday"><div class="eday-title">vendredi 04/12 <span class="eday-range">08:00 - 16:45</span></div><div class="erow"><span class="etime">08:00-08:55</span><span class="emat">FRANCAIS</span><span class="eprof">MANNINO C. · Salle 4B</span></div>
 <div class="erow"><span class="etime">08:55-09:50</span><span class="emat">ANGLAIS LV1</span><span class="eprof">LE MASLE C. · Salle 4B</span></div>
 <div class="erow"><span class="etime">10:10-11:05</span><span class="emat">TECHNOLOGIE</span><span class="eprof">ESPARIAT  C. · Salle 4B</span></div>
 <div class="erow"><span class="etime">11:05-12:00</span><span class="emat">ARTS PLASTIQUES</span><span class="eprof">CAMELIA G. · SALLE D'ARTS</span></div>
+<div class="erow pause"><span class="etime">12:00-13:45</span><span class="emat">Pause</span></div>
 <div class="erow"><span class="etime">13:45-16:45</span><span class="emat">ED.PHYSIQUE &amp; SPORT.</span><span class="eprof">CESBRON M. · INST° EXTERIEURE</span></div>
 </div>
 <div class="eday"><div class="eday-title">lundi 07/12 <span class="eday-range">08:00 - 16:45</span></div><div class="erow"><span class="etime">08:00-08:55</span><span class="emat">MATHEMATIQUES</span><span class="eprof">BELLUMORE S.</span></div>
+<div class="erow pause"><span class="etime">08:55-10:10</span><span class="emat">Pause</span></div>
 <div class="erow"><span class="etime">10:10-11:05</span><span class="emat">MATHEMATIQUES</span><span class="eprof">BELLUMORE S. · Salle 4B</span></div>
 <div class="erow"><span class="etime">11:05-12:00</span><span class="emat">FRANCAIS</span><span class="eprof">MANNINO C. · Salle 4B</span></div>
 <div class="erow"><span class="etime">12:00-12:55</span><span class="emat">LCA LATIN</span><span class="eprof">MANNINO C.</span></div>
+<div class="erow pause"><span class="etime">12:55-13:45</span><span class="emat">Pause</span></div>
 <div class="erow"><span class="etime">13:45-14:40</span><span class="emat">HISTOIRE &amp; GEOGRAPH.</span><span class="eprof">PLATANIA F. · Salle 4B</span></div>
 <div class="erow"><span class="etime">14:40-15:35</span><span class="emat">FRANCAIS</span><span class="eprof">MANNINO C. · Salle 4B</span></div>
 <div class="erow"><span class="etime">15:50-16:45</span><span class="emat">ANGLAIS LV1</span><span class="eprof">LE MASLE C. · Salle 4B</span></div>
 </div>
-<div class="eday"><div class="eday-title">mardi 08/12 <span class="eday-range">08:55 - 16:45</span></div><div class="erow"><span class="etime">08:55-09:50</span><span class="emat">HISTOIRE &amp; GEOGRAPH.</span><span class="eprof">PLATANIA F. · Salle 4B</span></div>
+<div class="eday"><div class="eday-title">mardi 08/12 <span class="eday-range">08:55 - 16:45</span></div><div class="erow pause"><span class="etime">08:00-08:55</span><span class="emat">Pause</span></div>
+<div class="erow"><span class="etime">08:55-09:50</span><span class="emat">HISTOIRE &amp; GEOGRAPH.</span><span class="eprof">PLATANIA F. · Salle 4B</span></div>
 <div class="erow"><span class="etime">10:10-11:05</span><span class="emat">FRANCAIS</span><span class="eprof">MANNINO C.</span></div>
 <div class="erow"><span class="etime">11:05-12:00</span><span class="emat">ESPAGNOL LV2</span><span class="eprof">QUERO  M. · Salle 4A</span></div>
+<div class="erow pause"><span class="etime">12:00-13:45</span><span class="emat">Pause</span></div>
 <div class="erow"><span class="etime">13:45-14:40</span><span class="emat">ESPAGNOL LV2</span><span class="eprof">QUERO  M. · Salle 4A</span></div>
 <div class="erow"><span class="etime">14:40-15:35</span><span class="emat">SCIENCES VIE &amp; TERRE</span><span class="eprof">LE ROND  S. · Salle 4B</span></div>
 <div class="erow"><span class="etime">15:50-16:45</span><span class="emat">LCA LATIN</span><span class="eprof">MANNINO C.</span></div>
 </div>
-<div class="eday"><div class="eday-title">mercredi 09/12 <span class="eday-range">08:55 - 12:00</span></div><div class="erow"><span class="etime">08:55-09:50</span><span class="emat">ENS. MORAL &amp; CIVIQUE</span><span class="eprof">QUERO  M.</span></div>
+<div class="eday"><div class="eday-title">mercredi 09/12 <span class="eday-range">08:55 - 12:00</span></div><div class="erow pause"><span class="etime">08:00-08:55</span><span class="emat">Pause</span></div>
+<div class="erow"><span class="etime">08:55-09:50</span><span class="emat">ENS. MORAL &amp; CIVIQUE</span><span class="eprof">QUERO  M.</span></div>
 <div class="erow"><span class="etime">10:10-11:05</span><span class="emat">FRANCAIS</span><span class="eprof">MANNINO C. · Salle 4B</span></div>
 <div class="erow"><span class="etime">11:05-12:00</span><span class="emat">ESPAGNOL LV2</span><span class="eprof">QUERO  M. · Salle 4A</span></div>
+<div class="erow pause"><span class="etime">12:00-17:00</span><span class="emat">Pause</span></div>
 </div>
 <div class="eday"><div class="eday-title">jeudi 10/12 <span class="eday-range">08:00 - 15:35</span></div><div class="erow"><span class="etime">08:00-08:55</span><span class="emat">CULTURE RELIGIEUSE</span><span class="eprof">ALLIONE D. · Salle 4B</span></div>
 <div class="erow"><span class="etime">08:55-09:50</span><span class="emat">PHYSIQUE-CHIMIE</span><span class="eprof">LAGIER M. · Salle 4B</span></div>
 <div class="erow"><span class="etime">10:10-12:00</span><span class="emat">MATHEMATIQUES</span><span class="eprof">BELLUMORE S. · Salle 4B</span></div>
 <div class="erow"><span class="etime">12:00-12:55</span><span class="emat">ANGLAIS LV1</span><span class="eprof">LE MASLE C. · Salle 4B</span></div>
+<div class="erow pause"><span class="etime">12:55-13:45</span><span class="emat">Pause</span></div>
 <div class="erow"><span class="etime">13:45-14:40</span><span class="emat">EDUCATION MUSICALE</span><span class="eprof">FAURE C. · SALLE D'ARTS</span></div>
 <div class="erow"><span class="etime">14:40-15:35</span><span class="emat">ANGLAIS LV1</span><span class="eprof">LE MASLE C. · Salle 4B</span></div>
+<div class="erow pause"><span class="etime">15:35-17:00</span><span class="emat">Pause</span></div>
 </div>
 <div class="eday"><div class="eday-title">vendredi 11/12 <span class="eday-range">08:00 - 16:45</span></div><div class="erow"><span class="etime">08:00-08:55</span><span class="emat">FRANCAIS</span><span class="eprof">MANNINO C. · Salle 4B</span></div>
 <div class="erow"><span class="etime">08:55-09:50</span><span class="emat">ANGLAIS LV1</span><span class="eprof">LE MASLE C. · Salle 4B</span></div>
 <div class="erow"><span class="etime">10:10-11:05</span><span class="emat">TECHNOLOGIE</span><span class="eprof">ESPARIAT  C. · Salle 4B</span></div>
 <div class="erow"><span class="etime">11:05-12:00</span><span class="emat">ARTS PLASTIQUES</span><span class="eprof">CAMELIA G. · SALLE D'ARTS</span></div>
 <div class="erow"><span class="etime">12:00-12:55</span><span class="emat">VIE DE CLASSE</span><span class="eprof">LE MASLE C.</span></div>
+<div class="erow pause"><span class="etime">12:55-13:45</span><span class="emat">Pause</span></div>
 <div class="erow"><span class="etime">13:45-16:45</span><span class="emat">ED.PHYSIQUE &amp; SPORT.</span><span class="eprof">CESBRON M. · INST° EXTERIEURE</span></div>
 </div>
+<div class="eday"><div class="eday-title">lundi 14/12 <span class="eday-range">10:10 - 16:45</span></div><div class="erow pause"><span class="etime">08:00-10:10</span><span class="emat">Pause</span></div>
+<div class="erow"><span class="etime">10:10-11:05</span><span class="emat">MATHEMATIQUES</span><span class="eprof">BELLUMORE S. · Salle 4B</span></div>
+<div class="erow"><span class="etime">11:05-12:00</span><span class="emat">FRANCAIS</span><span class="eprof">MANNINO C. · Salle 4B</span></div>
+<div class="erow"><span class="etime">12:00-12:55</span><span class="emat">LCA LATIN</span><span class="eprof">MANNINO C.</span></div>
+<div class="erow pause"><span class="etime">12:55-13:45</span><span class="emat">Pause</span></div>
+<div class="erow"><span class="etime">13:45-14:40</span><span class="emat">HISTOIRE &amp; GEOGRAPH.</span><span class="eprof">PLATANIA F. · Salle 4B</span></div>
+<div class="erow"><span class="etime">14:40-15:35</span><span class="emat">FRANCAIS</span><span class="eprof">MANNINO C. · Salle 4B</span></div>
+<div class="erow"><span class="etime">15:50-16:45</span><span class="emat">ANGLAIS LV1</span><span class="eprof">LE MASLE C. · Salle 4B</span></div>
+</div>
 <div class="section-title" id="devoirs-Patxi">📝 Devoirs</div>
-<div class="row ">
-  <div class="row-top">
-    <span class="matiere">HISTOIRE &amp; GEOGRAPH.</span>
-    <span class="ddate">lundi 30/11</span>
-  </div>
-  <div class="contenu">⬜ Apprendre bilan de géo</div>
-</div>
-<div class="row ">
-  <div class="row-top">
-    <span class="matiere">ANGLAIS LV1</span>
-    <span class="ddate">lundi 30/11</span>
-  </div>
-  <div class="contenu">⬜ Apprendre les verbes irréguliers pages 172/173, de Be à Run Terminer les exercices sur le prétérit simple si ça n’a pas été fait en classe</div>
-</div>
-<div class="row ">
-  <div class="row-top">
-    <span class="matiere">FRANCAIS</span>
-    <span class="ddate">lundi 30/11</span>
-  </div>
-  <div class="contenu">⬜ Contrôle de lecture : - Nouvelles fantastiques et naturalistes de Maupassant ( livre donné en classe !)</div>
-</div>
-<div class="row ">
-  <div class="row-top">
-    <span class="matiere">MATHEMATIQUES</span>
-    <span class="ddate">lundi 30/11</span>
-  </div>
-  <div class="contenu">⬜ Finir d'écrire et Apprendre leçon Fraction Faire exercices p.87 n° 30 - 33 - 40</div>
-</div>
 <div class="row ">
   <div class="row-top">
     <span class="matiere">ESPAGNOL LV2</span>
     <span class="ddate">mardi 01/12</span>
   </div>
   <div class="contenu">⬜ - Porter une paire de ciseaux et un tube de colle</div>
+</div>
+<div class="row ">
+  <div class="row-top">
+    <span class="matiere">SCIENCES VIE &amp; TERRE</span>
+    <span class="ddate">mardi 01/12</span>
+  </div>
+  <div class="contenu">⬜ Faire activité 1 (chapitre 3) (voir padlet) : non noté sur feuille Apporter : tablette (chargée)</div>
 </div>
 <div class="row ">
   <div class="row-top">
@@ -199,14 +197,14 @@ footer { text-align:center; font-size:0.65rem; color:#999; margin-top:16px; padd
     <span class="matiere">ANGLAIS LV1</span>
     <span class="ddate">jeudi 03/12</span>
   </div>
-  <div class="contenu">⬜ Apprendre la leçon sur le prétérit simple et la prononciation de la terminaison -ED</div>
+  <div class="contenu">⬜ Apprendre la leçon sur le prétérit simple et la prononciation de la terminaison -ED Apporter la fiche de préparation au conseil complétée</div>
 </div>
 <div class="row ">
   <div class="row-top">
     <span class="matiere">MATHEMATIQUES</span>
     <span class="ddate">jeudi 03/12</span>
   </div>
-  <div class="contenu">⬜ DS Fraction</div>
+  <div class="contenu">⬜ Calcul mental Revoir leçon /exerciecs fraction. Finir exo feuille jointe exo p.89 n° 64 -67</div>
 </div>
 <div class="row ">
   <div class="row-top">
@@ -220,7 +218,7 @@ footer { text-align:center; font-size:0.65rem; color:#999; margin-top:16px; padd
     <span class="matiere">SCIENCES VIE &amp; TERRE</span>
     <span class="ddate">mardi 08/12</span>
   </div>
-  <div class="contenu">⬜ Apporter tablette chargée</div>
+  <div class="contenu">⬜ Contrôle : chapitre 2</div>
 </div>
 <div class="row ">
   <div class="row-top">
@@ -229,13 +227,20 @@ footer { text-align:center; font-size:0.65rem; color:#999; margin-top:16px; padd
   </div>
   <div class="contenu">⬜ - Terminer de compléter le tableau commencé en classe</div>
 </div>
-<div class="section-title" id="notes-Patxi">📊 Notes (46)</div>
+<div class="row ">
+  <div class="row-top">
+    <span class="matiere">MATHEMATIQUES</span>
+    <span class="ddate">jeudi 10/12</span>
+  </div>
+  <div class="contenu">⬜ DS Fraction</div>
+</div>
+<div class="section-title" id="notes-Patxi">📊 Notes (49)</div>
 <div class="nrow">
   <div class="nrow-top">
     <span class="nmatiere">ANGLAIS LV1</span>
     <span class="moy bad">moy. 7.4/20</span>
   </div>
-  <div class="nchips"><span class="nchip bad" title="Note de participation · 2026-11-17 (classe: 14.13/20)">11/20</span><span class="nchip bad" title="Tâche finale : Show me your shield · 2026-11-05 (classe: 14.84/20)">6/20</span><span class="nchip bad" title="Évaluation de fin de séquence : Show me your shield · 2026-10-16 (classe: 16.5/30)">7/30</span><span class="nchip " title="Questions pour faire connaissance · 2026-09-21">Abs /10</span><span class="nchip bad" title="Flash test sur les villes britanniques · 2026-09-14 (classe: 8.28/10)">4/10</span></div>
+  <div class="nchips"><span class="nchip good" title="Interrogation orale aléatoire sur les verbes irréfuliers · 2026-11-30 (classe: 1.75/10)">2,5/10</span><span class="nchip bad" title="Verbes irréguliers · 2026-11-23 (classe: 7.69/12)">6/12</span><span class="nchip bad" title="Note de participation · 2026-11-17 (classe: 14.13/20)">11/20</span><span class="nchip bad" title="Tâche finale : Show me your shield · 2026-11-05 (classe: 14.84/20)">6/20</span><span class="nchip bad" title="Évaluation de fin de séquence : Show me your shield · 2026-10-16 (classe: 16.5/30)">7/30</span><span class="nchip " title="Questions pour faire connaissance · 2026-09-21">Abs /10</span><span class="nchip bad" title="Flash test sur les villes britanniques · 2026-09-14 (classe: 8.28/10)">4/10</span></div>
 </div>
 <div class="nrow">
   <div class="nrow-top">
@@ -254,9 +259,9 @@ footer { text-align:center; font-size:0.65rem; color:#999; margin-top:16px; padd
 <div class="nrow">
   <div class="nrow-top">
     <span class="nmatiere">EDUCATION MUSICALE</span>
-    <span class="moy good">moy. 15.8/20</span>
+    <span class="moy good">moy. 13.8/20</span>
   </div>
-  <div class="nchips"><span class="nchip good" title="Test Mm · 2026-11-20 (classe: 8.19/10)">10/10</span><span class="nchip bad" title="Projet ostinato · 2026-11-16 (classe: 8.55/10)">8/10</span><span class="nchip bad" title="Ch Stand · 2026-11-12 (classe: 15.94/20)">13/20</span><span class="nchip " title="Ch groupe · 2026-10-19">Abs /10</span><span class="nchip bad" title="EE1 · 2026-10-19 (classe: 14.16/20)">10/20</span><span class="nchip good" title="Ostinato · 2026-10-09 (classe: 9.11/10)">10/10</span></div>
+  <div class="nchips"><span class="nchip bad" title="Accord clavier · 2026-11-29 (classe: 4.13/5)">1/5</span><span class="nchip good" title="Test Mm · 2026-11-20 (classe: 8.19/10)">10/10</span><span class="nchip bad" title="Projet ostinato · 2026-11-16 (classe: 8.55/10)">8/10</span><span class="nchip bad" title="Ch Stand · 2026-11-12 (classe: 15.94/20)">13/20</span><span class="nchip bad" title="EE1 · 2026-10-19 (classe: 14.16/20)">10/20</span><span class="nchip " title="Ch groupe · 2026-10-19">Abs /10</span><span class="nchip good" title="Ostinato · 2026-10-09 (classe: 9.11/10)">10/10</span></div>
 </div>
 <div class="nrow">
   <div class="nrow-top">
@@ -327,23 +332,16 @@ footer { text-align:center; font-size:0.65rem; color:#999; margin-top:16px; padd
 <div class="row ">
   <div class="row-top">
     <span class="matiere">C</span>
-    <span class="ddate">lundi 30/11</span>
-  </div>
-  <div class="contenu">⬜ - RALLYE LECTURE CE1 en ligne: les DOCUMENTAIRES ANIMALIERS A poursuivre -Anglais: QR code+lutin bleu: HIGH FIVE vocabulaire des chiffres jusqu'à 5 le nom des doigts de la main +commencer à apprendre la chanson à son rythme (pas en même temps que la musique trop rapide):écouter, répéter puis chanter sans le support, plus lentement L'apprentissage de l'anglais en CE1 reste essentiellement à l'oral: l'enfant doit reconnaître le mot prononcé à l'oral, le répéter correctement et savoir le traduire du français à l'anglais ou de l'anglais au français. Les fiches données avec des mots écrits aident les parents à accompagner leur enfant. Merci -Dictée: son (o) n°9 mots+phrases -Repérage dans l'Espace: cahier vert: connaître les mots de position+ s'entrainer à reconnaître les points de vue -Maths: leçon N7 les centaines</div>
-</div>
-<div class="row ">
-  <div class="row-top">
-    <span class="matiere">C</span>
     <span class="ddate">mardi 01/12</span>
   </div>
-  <div class="contenu">⬜ PHOTO DE NOEL Prévoir jolie tenue de Noël et accessoires! -Vivant: cahier vert: vivipares et ovipares (définition et exemples) +revoir vertébrés et invertébrés. - Revoir G2: les types de phrases -Lecture: gare à la maitresse chapitre 2</div>
+  <div class="contenu">⬜ OUVERTURE du 2e Rallye lecture :) (en parallèle du 1er à continuer): LES CONTES TRADITIONNELS en lien avec notre conte détourné de littérature étudié en classe: Gare à la maîtresse. PHOTO DE NOEL Prévoir jolie tenue de Noël et accessoires! vente de blé (1euro) -Vivant: cahier vert: vivipares et ovipares (définition et exemples) +revoir vertébrés et invertébrés. - Revoir G2: les types de phrases+ leçon G3 la phrase interrogative -Lecture: gare à la maitresse chapitre 2</div>
 </div>
 <div class="row ">
   <div class="row-top">
     <span class="matiere">C</span>
     <span class="ddate">jeudi 03/12</span>
   </div>
-  <div class="contenu">⬜ - Evaluation Grammaire: les types de phrases et la ponctuation G2 Reconnaître les types de phrases: déclarative, interrogative (question), impérative (ordre) Savoir ajouter à une phrase la ponctuation de fin: pensez que le point d'exclamation est associé à une émotion. Savoir poser une question correctement à l'écrit. Savoir transformer une phrase déclarative en question ou le contraire, savoir donner un ordre...</div>
+  <div class="contenu">⬜ OUVERTURE du 2e Rallye lecture :) (en parallèle du 1er à continuer): LES CONTES TRADITIONNELS en lien avec notre conte détourné de littérature étudié en classe: Gare à la maîtresse. - Evaluation Grammaire: les types de phrases et la ponctuation G2 Reconnaître les types de phrases: déclarative, interrogative (question), impérative (ordre) Savoir ajouter à une phrase la ponctuation de fin: pensez que le point d'exclamation est associé à une émotion. Savoir poser une question correctement à l'écrit. Savoir transformer une phrase déclarative en question ou le contraire, savoir donner un ordre... -Maths: leçon calcul soustraire un nombre à 10</div>
 </div>
 <div class="row ">
   <div class="row-top">
